@@ -27,7 +27,7 @@ backports-cached-property==1.0.2
     # via -r dev.in
 bandit==1.7.8
     # via -r dev.in
-black==23.3.0
+black==26.3.1
     # via -r dev.in
 build==1.2.2.post1
     # via
@@ -113,9 +113,7 @@ isort==5.13.2
 jedi==0.19.2
     # via ipython
 jinja2==3.1.6
-    # via
-    #   -c base.txt
-    #   pytest-html
+    # via pytest-html
 jsonschema==4.25.0
     # via
     #   -c base.txt
@@ -137,9 +135,7 @@ markdown-it-py==3.0.0
     #   -c base.txt
     #   rich
 markupsafe==3.0.3
-    # via
-    #   -c base.txt
-    #   jinja2
+    # via jinja2
 matplotlib-inline==0.1.7
     # via ipython
 mccabe==0.7.0
@@ -172,7 +168,7 @@ parso==0.8.4
     # via jedi
 pathable==0.4.3
     # via jsonschema-path
-pathspec==0.12.1
+pathspec==1.0.4
     # via black
 pbr==6.1.0
     # via stevedore
@@ -263,6 +259,8 @@ python-dateutil==2.8.2
     # via
     #   -c base.txt
     #   freezegun
+pytokens==0.4.1
+    # via black
 pyyaml==6.0.2
     # via
     #   -c base.txt
